@@ -60,7 +60,7 @@ export default function PagePurchases({
 
   const [purchase = 0, fuel = 0, payment = 0] = useWatch({
     control: form.control,
-    name: ["purchase", "fuel", "cleaning", "payment"],
+    name: ["purchase", "fuel", "payment"],
   });
 
   const total = useMemo(
