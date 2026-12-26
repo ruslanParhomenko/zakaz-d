@@ -115,7 +115,7 @@ export default function BodyTable({
                   {income || ""}
                 </TableCell>
                 <TableCell
-                  className="w-1/4 text-center text-red-700 py-1"
+                  className="w-1/4 text-center text-red-700 py-0"
                   onClick={() => {
                     purchaseByDay &&
                       router.push(

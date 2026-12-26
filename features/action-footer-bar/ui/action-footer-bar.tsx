@@ -44,7 +44,7 @@ export function ActionFooterBar({
 
   return (
     <div className="grid grid-rows-[auto_0.5fr] gap-2 w-full h-full">
-      <div className="flex flex-col h-[82dvh]">
+      <div className="flex flex-col h-[77dvh]">
         <ArchiveTable
           month={month}
           year={year}
