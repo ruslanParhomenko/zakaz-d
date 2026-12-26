@@ -61,19 +61,19 @@ function NumericInput({
                     "text-center bg-border rounded-md",
                     className,
                     value &&
-                      "bg-background border-0 shadow-none font-bold text-blue-600",
+                      "bg-background border-0 shadow-none font-bold text-black",
                   )}
                 />
               </FormControl>
             </PopoverTrigger>
             <PopoverContent
-              className={cn("w-64 p-3 grid grid-cols-3 gap-3 bg-border mt-1")}
+              className={cn("w-64 p-3 grid grid-cols-3 gap-3 mt-1 bg-black")}
             >
               {Array.from({ length: 9 }, (_, i) => i + 1).map((num) => (
                 <Button
                   key={num}
                   variant="outline"
-                  className="h-12 text-xl bg-background"
+                  className="h-12 text-xl bg-white/80! text-black font-bold"
                   onClick={() => onChange((value ?? "") + num)}
                 >
                   {num}
@@ -81,7 +81,7 @@ function NumericInput({
               ))}
               <Button
                 variant="outline"
-                className="h-12 text-xl bg-background"
+                className="h-12 text-xl bg-white/80! text-black font-bold"
                 onClick={() => {
                   if (!(value ?? "").includes(".")) {
                     onChange("-" + (value ?? ""));
@@ -93,14 +93,14 @@ function NumericInput({
 
               <Button
                 variant="outline"
-                className="h-12 text-xl bg-background"
+                className="h-12 text-xl bg-white/80! text-black font-bold"
                 onClick={() => onChange((value ?? "") + "0")}
               >
                 0
               </Button>
               <Button
                 variant="outline"
-                className="h-12 text-xl bg-background"
+                className="h-12 text-xl bg-white/80! text-black font-bold"
                 onClick={() => {
                   if (!(value ?? "").includes(".")) {
                     onChange((value ?? "") + ".");
@@ -111,7 +111,7 @@ function NumericInput({
               </Button>
               <Button
                 variant="outline"
-                className="h-12 text-xl text-rd bg-background"
+                className="h-12 text-xl bg-white/80! text-red-500"
                 onClick={() => onChange((value ?? "").slice(0, -1))}
               >
                 x
@@ -119,7 +119,7 @@ function NumericInput({
 
               <Button
                 variant="outline"
-                className="h-12 text-xl col-span-2  bg-background"
+                className="h-12 text-xl col-span-2 bg-white/80! text-black"
                 onClick={() => setOpen(false)}
               >
                 ok

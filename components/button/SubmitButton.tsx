@@ -26,7 +26,7 @@ export default function SubmitButton({
         type="submit"
         disabled={isSubmitting}
         aria-label="Сохранить"
-        className="h-8 w-18  border-blue-600 text-white font-bold"
+        className="h-8 w-18 font-bold"
       >
         save
       </Button>

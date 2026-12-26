@@ -20,11 +20,11 @@ export default function FieldForm({
         <span
           title={label}
           aria-label={label}
-          className="shrink-0 text-blue-700"
+          className="shrink-0 text-blue-500"
         >
           {icon}
         </span>
-        <NumericInput fieldName={fieldName} className="w-64" />
+        <NumericInput fieldName={fieldName} className="w-64 bg-white/80!" />
       </Field>
       <FieldSeparator />
     </>

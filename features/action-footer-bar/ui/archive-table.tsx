@@ -18,7 +18,7 @@ export default function ArchiveTable({
 
   return (
     <>
-      <Table className="table-fixed w-full border-separate border-spacing-y-0.5">
+      <Table className="table-fixed w-full border-separate border-spacing-y-1">
         <TableBody>
           {days.map((row) => {
             const purchaseByDay = dataPurchases?.days?.[row.day];
@@ -39,21 +39,17 @@ export default function ArchiveTable({
                 key={row.day}
                 className="cursor-pointer border-0  [&>td]:border-0 [&>td]:py-0.5"
               >
-                <TableCell
-                  className={cn(
-                    "w-1/4",
-                    income && "text-blue-800 bg-border rounded-md",
-                  )}
-                >
+                <TableCell className={cn("w-1/4", income && "text-blue-500")}>
                   {income > 0 && String(row.day).padStart(2, "0")}
                 </TableCell>
-                <TableCell
-                  className={cn(
-                    "w-1/4",
-                    expense && "text-red-800 bg-border rounded-md",
-                  )}
-                >
-                  {expense > 0 && String(row.day).padStart(2, "0")}
+                <TableCell className={cn("w-1/4", expense && "text-red-500")}>
+                  <span>
+                    {expense > 0 && String(row.day).padStart(2, "0")} :
+                  </span>
+                  <span className="ml-2 text-[10px]">
+                    {expense.toString()?.[0]}_
+                    {expense.toString()?.[expense.toString().length - 1]}
+                  </span>
                 </TableCell>
               </TableRow>
             );
