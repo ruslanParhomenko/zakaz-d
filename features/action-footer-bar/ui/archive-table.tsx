@@ -18,7 +18,7 @@ export default function ArchiveTable({
 
   return (
     <>
-      <Table className="table-fixed w-full border-separate border-spacing-y-1">
+      <Table className="table-fixed w-full border-separate border-spacing-y-0.5">
         <TableBody>
           {days.map((row) => {
             const purchaseByDay = dataPurchases?.days?.[row.day];
